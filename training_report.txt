@@ -1,0 +1,10 @@
+Sign Language Detection Model Training Report
+==========================================
+
+Total samples: 44497
+Number of classes: 28
+
+Removed classes (insufficient samples):
+- nothing
+
+Overall accuracy: 97.60%
